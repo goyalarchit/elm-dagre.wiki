@@ -121,7 +121,7 @@ Welcome to the elm-dagre wiki!
   5. Improve Crossing Edge Count algorithm. The current implementation
      uses Insertion Sort for counting Edge crossing between Layers
      (O|E|^2). Tree accumulator based cross-count algorithm given in
-     [[https://jgaa.info/accepted/2004/BarthMutzelJuenger2004.8.2.pdf][Barth, et al., "Simple and Efficient Bilayer Cross Counting"]]. It
+     [[https://jgaa.info/index.php/jgaa/article/view/paper88][Barth, et al., "Simple and Efficient Bilayer Cross Counting"]]. It
      is an improvement over algorithm by Malhotra et. al. in paper [[https://link.springer.com/content/pdf/10.1007%2F3-540-46648-7_6.pdf][An
      E log E Line Crossing Algorithm for Levelled Graphs]].
   6. Improve the Horizontal Compaction Algorithm. The current
